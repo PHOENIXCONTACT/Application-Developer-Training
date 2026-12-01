@@ -32,7 +32,7 @@ This chapter shows several **optional** extension points. Work through the secti
 | ---- | ----- |
 | Projects / files | `PencilFactory.Orders` assignments, `Properties/Strings*.resx`, Colorizing + Notifications, Assembling results, Colorizing `States/` |
 | Classes | Product/Recipe assignment, `INotificationSender`, state classes, optional `OutOfTolerance` |
-| UI | OrderManagement plugin names, Notifications, Resources `CellState`, Worker Support / workplan |
+| UI | OrderManagement plugin names, Notifications, Resources `CellState`, Instructions / workplan |
 
 For new files, let Visual Studio add missing usings (`Ctrl + .`).
 

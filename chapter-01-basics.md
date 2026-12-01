@@ -551,7 +551,7 @@ public class AssemblingParameters : VisualInstructionParameters
 }
 ```
 
-You want to configure the text that is displayed on the worker instruction.
+You want to configure the text that is displayed on the Instructions.
 Click on the *Assembling Task* step to edit it and configure it as shown in
 the screenshot below. The text to put in could be `Put the graphite into the slats and glue them together. Then cut the result into pieces and shape each of them`. But could be
 anything you want.

@@ -32,7 +32,7 @@ You will reuse that ColorChange activity. The new part is a second trigger that 
 | ---- | ----- |
 | Projects / files | `PencilFactory.ControlSystem/SetupTriggers/` (`ResetColorAfterProduction*`) |
 | Classes / types | Cleanup config + trigger, reuse `ColorChangeActivity` from chapter 5 |
-| UI areas | SetupProvider configuration, Worker Support, Resources (Color property), Orders |
+| UI areas | SetupProvider configuration, Instructions, Resources (Color property), Orders |
 
 For new files, let Visual Studio add missing usings (`Ctrl + .`). Keep the namespaces shown in the chapter examples.
 
@@ -204,7 +204,7 @@ then Save and Restart.
 
 ### Check your progress
 
-* After a Brown order finishes completely: Worker Support shows cleanup to Green, then SUCCESS
+* After a Brown order finishes completely: Instructions shows cleanup to Green, then SUCCESS
 * Resources UI: ColorizingCell.Color is Green again
 * A following Brown order needs setup again (cell no longer stays Brown)
 

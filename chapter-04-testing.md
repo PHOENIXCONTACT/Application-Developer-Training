@@ -129,7 +129,7 @@ Use these only after you tried mirroring Colorizing yourself:
 ### Check your progress
 
 * TestingCell and SimulatedTestingDriver exist. Driver reference is set
-* Testing needs no Worker Support click (simulation drives Ready / Result)
+* Testing needs no Instructions click (simulation drives Ready / Result)
 
 ## Workplan and verify
 
@@ -341,7 +341,7 @@ Testing reuses the Colorizing automatic pattern: same Ready / ProcessStart / Pro
 <summary>Compare your answers after attempting the questions and practice</summary>
 
 1. Same: signal strings and the handshake methods. Renamed: cell, activity, results, simulated driver, namespaces/project.
-2. Testing is driven by the simulated driver (Ready / ProcessResult), like Colorizing, not by Worker Support.
+2. Testing is driven by the simulated driver (Ready / ProcessResult), like Colorizing, not by Instructions.
 3. The wrong type never matches in `StartActivity` / `OnInputChanged`, so Testing may never start or never complete.
 
 **Practice feedback:** Optional only. A second TestingCell can run Testing without new code. Remove it afterwards. Unlike Colorizing, the two testers need no different colors.

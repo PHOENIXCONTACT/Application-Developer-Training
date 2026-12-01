@@ -33,7 +33,7 @@ Chapter 3 used one ColorizingCell per color. Here you keep only **one** cell (st
 | CLI | `moryx add step ColorChange` (then delete unused resource files) |
 | Projects | `PencilFactory` (`ColorChangeStep/*`, `ColorizingCapabilities`), `PencilFactory.ControlSystem` (SetupTriggers), `PencilFactory.Resources.Colorizing` |
 | Classes | `ColorChangeActivity`, `ColorChangeParameters`, `ProvideColorTrigger`, updates on `ColorizingCell` |
-| UI | Resources (one ColorizingCell + VisualInstructor + Driver), SetupProvider, Worker Support, Orders |
+| UI | Resources (one ColorizingCell + VisualInstructor + Driver), SetupProvider, Instructions, Orders |
 
 For new files, let Visual Studio add missing usings (`Ctrl + .`).
 
@@ -441,7 +441,7 @@ Then production runs as before (Assembling, Colorizing, Testing).
 ### Check your progress
 
 * One ColorizingCell remains (Color starts as Green). VisualInstructor **and** Driver linked
-* Brown order: Worker Support shows ColorChange to Brown **before** Assembling / Colorizing / Testing
+* Brown order: Instructions shows ColorChange to Brown **before** Assembling / Colorizing / Testing
 * After Success on ColorChange, Resources UI shows ColorizingCell.Color = Brown, then production runs
 * Control test: cell already Brown → no setup instruction for a Brown order
 
@@ -512,7 +512,7 @@ Compare cell `Color` with the product color before each run. For Failed: only on
 | Symptom | Likely cause |
 | --- | --- |
 | Brown order stalls with no ColorChange | Trigger not activated in SetupProvider, app not restarted after config, Evaluate never returns true |
-| ColorChange never appears in Worker Support | Setup session / VisualInstructor not linked, ColorChange not handled in cell StartActivity |
+| ColorChange never appears in Instructions | Setup session / VisualInstructor not linked, ColorChange not handled in cell StartActivity |
 | Setup runs but Color stays Green | ColorChange does not update cell Color / Capabilities on Success |
 | ColorChange appears although cell color already matches | Confirm Resources shows the same Color as the product. If yes: in `ColorChangeCompleted`, assign via the `Color` **property** (not only `_color`) so Capabilities update. Don't forget to save and restart after fixing |
 | Production fails often after setup | Simulation success rate low. See tip above |

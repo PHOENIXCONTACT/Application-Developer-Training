@@ -465,7 +465,7 @@ packingCell.VisualInstructor = packingInstructor;
 factory.Children.Add(packingInstructor);
 ```
 
-The previous shared instructor can remain as an unused resource. In Worker Support select the display of the station you are operating. Use separate browser tabs when confirming different stations. The earlier screenshots show the sequential example's shared display.
+The previous shared instructor can remain as an unused resource. In Instructions select the display of the station you are operating. Use separate browser tabs when confirming different stations. The earlier screenshots show the sequential example's shared display.
 
 ### Afterwards
 
@@ -566,7 +566,7 @@ Several parallel orders with Green (`100001`) in parallel, not Brown Classic.
 - Only auto cells (T-3 excluded via constraint)
 - Observe several activity assignments: both T-1 and T-2 should be used under load. Do not infer a strict alternating schedule from this selector. Completion timing and available candidates affect each choice.
 
-If a manual station appears idle, first select its dedicated display in Worker Support. Confirm the instructor references from the initializer before interpreting a missing instruction as a routing error.
+If a manual station appears idle, first select its dedicated display in Instructions. Confirm the instructor references from the initializer before interpreting a missing instruction as a routing error.
 
 ### Check your progress
 
@@ -626,7 +626,7 @@ Threshold **1** lets the manual cell in sooner when Testing is busy. Threshold *
 | T-3 never used | Threshold not reached, Colorizing bottleneck, only Green orders (constraint) |
 | Green reaches T-3 | Constraint missing / wrong `AcceptedColor` / ReadyToWork without constraint |
 | Always same auto cell | LoadBalancer not configured or SortOrder before Optimizer incorrectly |
-| Worker Support shows wrong / overlapping instructions when several orders run | Several manual cells still share **one** VisualInstructor. With MaxRunningOperations > 1 they can push instructions to the same display. Give Assembling, Colorizing, Manual Testing and Packing each their own instructor (as in the initializer change above) |
+| Instructions shows wrong / overlapping instructions when several orders run | Several manual cells still share **one** VisualInstructor. With MaxRunningOperations > 1 they can push instructions to the same display. Give Assembling, Colorizing, Manual Testing and Packing each their own instructor (as in the initializer change above) |
 | Selectors have no effect | ProcessEngine not saved/restarted, wrong plugin names |
 | No Testing cell at all | Capabilities/`ProvidedBy` broken, see [Troubleshooting](troubleshooting.md#processengine-routing--no-matching-cell) |
 

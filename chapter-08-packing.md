@@ -37,7 +37,7 @@ This chapter: write `Populate`, build `PackingCell` like Assembling, add workpla
 | ---- | ----- |
 | Projects / files | `PackingStep/*`, `PencilFactory.Resources.Packing` |
 | Classes / types | `PackingParameters`, `PackingActivity`, `PackingCell` |
-| UI | Resources (PackingCell + VisualInstructor), Workplans, Products (recipe), Orders, Worker Support |
+| UI | Resources (PackingCell + VisualInstructor), Workplans, Products (recipe), Orders, Instructions |
 
 For new files, let Visual Studio add missing usings (`Ctrl + .`).
 
@@ -228,7 +228,7 @@ Without a Default recipe the order will not start.
 
 ## Test in the UI
 
-1. Worker Support / Display = VisualInstructor
+1. Instructions / Display = VisualInstructor
 2. Orders: product Retail Pack, quantity 1, CREATE, BEGIN
 3. Worker assistance Instruction must show Quantity, pencil name and carton from the PartLinks
 4. SUCCESS, order finished
@@ -241,7 +241,7 @@ Optional beforehand: order GraphitePencil quantity 20 (pencil line). Not technic
 
 ### Check your progress
 
-* Retail Pack order BEGIN: Worker Support instruction shows Quantity, pencil name and carton from PartLinks
+* Retail Pack order BEGIN: Instructions instruction shows Quantity, pencil name and carton from PartLinks
 * SUCCESS completes the order. Recipe Classification is Default on the Retail Pack
 * Pencil-line workplan is unchanged (Assembling/Colorizing/Testing still for GraphitePencil products)
 
@@ -266,7 +266,7 @@ Packing reuses the manual-cell lifecycle. `Populate` turns the ordered pack's Pa
 
 ## Practice
 
-1. Give the **second** pack from chapter 7 a Default recipe on the **same** Retail Pack workplan (no C# changes). Predict the Worker Support instruction, then run an order and check Quantity / pencil / carton.
+1. Give the **second** pack from chapter 7 a Default recipe on the **same** Retail Pack workplan (no C# changes). Predict the instructions, then run an order and check Quantity / pencil / carton.
 
 2. Customer request: "Change this pack from ten to twelve pencils, but keep the same packing process." Change only the Quantity in Products, predict the new instruction, run one order, then restore the original Quantity.
 
