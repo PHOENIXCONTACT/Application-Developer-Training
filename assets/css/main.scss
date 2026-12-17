@@ -1,0 +1,18 @@
+---
+---
+
+@import "bootstrap/scss/functions";
+
+// MORYX brand green, used for accents such as stats, icons and borders
+$brand: #20A07F;
+// Darker shade of the brand green for text, links, buttons and the navbar.
+// Required for sufficient contrast
+$primary: #18785F;
+
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/bootstrap";
+
+@import "bootstrap-icons";
+
+@import "rouge";
+@import "training";

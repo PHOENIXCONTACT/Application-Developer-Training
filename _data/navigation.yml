@@ -1,0 +1,27 @@
+# Pages of the training, shown in the middle of the navbar
+sections:
+- title: Overview
+  url: "/"
+- title: Glossary
+  url: "/glossary.html"
+- title: Troubleshooting
+  url: "/troubleshooting.html"
+
+# External links, shown on the right of the navbar and marked as external
+external:
+- title: MORYX
+  icon: bi-house
+  url: https://www.moryx-industry.net
+- title: Docs
+  icon: bi-book
+  url: https://github.com/PHOENIXCONTACT/MORYX-Framework/tree/main/docs
+- title: GitHub
+  icon: bi-github
+  url: https://github.com/PHOENIXCONTACT/Application-Developer-Training
+
+# Legal information, shown in the footer
+legal:
+- title: Site notice
+  url: https://www.phoenixcontact.com/en-pc/impressum
+- title: Data privacy
+  url: https://www.phoenixcontact.com/en-pc/legal-information/data-privacy

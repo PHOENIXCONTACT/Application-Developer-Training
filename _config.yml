@@ -1,0 +1,25 @@
+title: MORYX Application Developer Training
+description: "Build a MORYX application from scratch and learn MORYX concepts and terminology on the way."
+baseurl: "/Application-Developer-Training"
+url: "https://phoenixcontact.github.io"
+repository: "PHOENIXCONTACT/Application-Developer-Training"
+repository_url: "https://github.com/PHOENIXCONTACT/MORYX-Framework"
+logo: "/assets/images/moryx_small.png"
+lang: en
+
+# Build settings
+plugins:
+  - jekyll-seo-tag
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+
+highlighter: rouge
+
+# Every Markdown page uses the training layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
