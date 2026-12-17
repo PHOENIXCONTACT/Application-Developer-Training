@@ -1,0 +1,12 @@
+title: MORYX Application Developer Training
+description: "Build a MORYX application from scratch and learn MORYX concepts and terminology on the way."
+baseurl: "/Application-Developer-Training"
+url: "https://phoenixcontact.github.io"
+
+theme: jekyll-theme-cayman
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
